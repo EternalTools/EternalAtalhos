@@ -7,12 +7,16 @@
 > Aperte uma combinação de teclas (por exemplo **Ctrl + Alt + A**) e um programa abre — de qualquer lugar, mesmo com
 > outro programa na frente.
 
+**⬇️ O jeito mais fácil:** baixe o **[EternalTools-Instalador.exe](https://github.com/EternalTools/EternalTools/releases/latest/download/EternalTools-Instalador.exe)**, abra e clique em **Instalar** no EternalAtalhos. Ele cuida das atualizações, e não precisa de Python. Se o Windows avisar, clique em **Mais informações ▸ Executar assim mesmo**. [Conheça o EternalTools](https://github.com/EternalTools/EternalTools).
+
 Da família **EternalTools**.
 
 **Idioma:** português ou inglês, na aba **Opções**. A escolha vale para todas as ferramentas EternalTools (o EternalDub e o EternalSite têm a opção deles).
 
 ## Como abrir
 
+- **Pelo EternalTools (o mais fácil):** baixe o [instalador](https://github.com/EternalTools/EternalTools/releases/latest/download/EternalTools-Instalador.exe) e clique em **Instalar** no canal
+  **EternalAtalhos**.
 - **Pelo código:** dois cliques em `Iniciar_EternalAtalhos.bat`. Na primeira vez ele instala o **PySide6** se faltar
   (sem mexer na versão que já está instalada).
 - **Como programa:** dois cliques em `Gerar_EXE.bat`; depois use `dist\EternalAtalhos\EternalAtalhos.exe`.
