@@ -9,6 +9,16 @@
 
 **⬇️ O jeito mais fácil:** baixe o **[EternalTools-Instalador.exe](https://github.com/EternalTools/EternalTools/releases/latest/download/EternalTools-Instalador.exe)**, abra e clique em **Instalar** no EternalAtalhos. Ele cuida das atualizações, e não precisa de Python. Se o Windows avisar, clique em **Mais informações ▸ Executar assim mesmo**. [Conheça o EternalTools](https://github.com/EternalTools/EternalTools).
 
+<!-- imagens -->
+<p align="center">
+  <img src="docs/demo.gif" alt="O EternalAtalhos cria uma combinação de teclas para um programa" width="760">
+</p>
+
+<p align="center">
+  <a href="docs/atalhos.png"><img src="docs/atalhos.png" alt="Os atalhos" title="Os atalhos" width="760"></a>
+</p>
+<!-- /imagens -->
+
 Da família **EternalTools**.
 
 **Idioma:** português ou inglês, na aba **Opções**. A escolha vale para todas as ferramentas EternalTools (o EternalDub e o EternalSite têm a opção deles).

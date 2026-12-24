@@ -10,6 +10,16 @@
 
 🇧🇷 **[Leia em português](README.pt-BR.md)** (full documentation)
 
+<!-- imagens -->
+<p align="center">
+  <img src="docs/en/demo.gif" alt="EternalAtalhos creates a key combination for a program" width="760">
+</p>
+
+<p align="center">
+  <a href="docs/en/atalhos.png"><img src="docs/en/atalhos.png" alt="The shortcuts" title="The shortcuts" width="760"></a>
+</p>
+<!-- /imagens -->
+
 Part of the **EternalTools** family. The interface is available in English and Portuguese (**Options** tab).
 
 - **To run it from source:** double-click `Iniciar_EternalAtalhos.bat` (installs PySide6 if missing), or build the .exe with `Gerar_EXE.bat`.
